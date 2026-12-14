@@ -1,0 +1,5 @@
+series_id,file,description,rows,start,end
+NASDAQCOM,nasdaq_composite.csv,Nasdaq Composite Index (daily close),14082,1971-02-05,2026-12-11
+SP500,sp500.csv,"S&P 500 Index (daily close, 10y on FRED)",2514,2016-12-12,2026-12-11
+DJIA,djia.csv,Dow Jones Industrial Average (daily close),2514,2016-12-12,2026-12-11
+VIXCLS,vix.csv,CBOE Volatility Index VIX (daily close),9337,1990-01-02,2026-12-11

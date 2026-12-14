@@ -1,0 +1,7 @@
+protocol,sharpe,detail,note
+naive_best_in_sample,2.437898536414204,Donchian_20_L,"best of N, optimised on the first half"
+same_choice_out_of_sample,0.022032569916445664,Donchian_20_L,that same strategy on the unseen second half
+buy_and_hold_full,0.5840922353382496,nasdaq_composite,hold the index over the whole window
+buy_and_hold_second_half,0.4767435754811573,nasdaq_composite,hold the index over the out-of-sample half
+walk_forward,0.8648943885732885,rolling 5y-train / 1y-test,"re-select the best strategy each year, hold it out-of-sample"
+buy_and_hold_walk_forward_window,0.6326724132989298,nasdaq_composite,hold the index over the walk-forward window

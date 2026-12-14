@@ -1,0 +1,2 @@
+instrument,T,N,cost,best_full_name,best_full_sharpe,best_is_name,best_is_sharpe,best_is_oos_sharpe,is_oos_corr,buyhold_full,walk_forward,buyhold_wf
+nasdaq_composite,14081,86,0.0002,Donchian_20_L,1.032693970226992,Donchian_20_L,2.437898536414204,0.022032569916445664,0.06453504896534967,0.5840922353382496,0.8648943885732885,0.6326724132989298

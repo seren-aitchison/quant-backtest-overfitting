@@ -1,0 +1,2 @@
+# only needed to re-run scripts/00_fetch_fred.py (provenance); data is committed
+pandas==3.1.2

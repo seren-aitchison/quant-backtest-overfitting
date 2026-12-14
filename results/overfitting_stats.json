@@ -1,0 +1,18 @@
+{
+  "instrument": "nasdaq_composite",
+  "T": 14081,
+  "N": 86,
+  "n_blocks": 16,
+  "best_full_name": "Donchian_20_L",
+  "best_full_sharpe": 1.032693970226992,
+  "sharpe_std_across_trials": 0.5375947407460511,
+  "deflated_sr": 0.01560494983540365,
+  "benchmark_sharpe": 1.3316624832801862,
+  "best_skew": -0.6213606019829547,
+  "best_kurtosis": 34.6131648927913,
+  "pbo": 0.006682206682206682,
+  "pbo_median_logit": 3.032546246676706,
+  "pbo_noise": 0.5558663558663559,
+  "pbo_noise_median_logit": -0.3011050927839216,
+  "n_splits": 12870
+}
